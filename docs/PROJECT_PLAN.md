@@ -1,6 +1,6 @@
 # Security Portfolio 프로젝트 계획서
 
-상태: Draft v0.2 — 프로젝트 수행자 검토 및 승인 대기
+상태: Draft v0.3 — 프로젝트 수행자 검토 및 승인 대기
 
 ## 1. 개요
 - 목적 및 대상: IT 기업 보안 직무 채용 담당자와 기술 면접관에게 보안 문제를 식별·분석하고 조치 결과를 검증하는 역량을 근거 기반으로 전달한다.
@@ -10,10 +10,12 @@
 - 원칙: Evidence-Based, Security by Design, 최소 구성, Human-in-the-loop, 변경 추적.
 
 ## 2. 콘텐츠
-핵심 역량 후보:
-1. 보안 진단 및 분석: 포트 스캔, 서비스 식별, 불필요 서비스 제거 및 재스캔.
-2. 인증 및 접근 통제: FreeIPA, HBAC, Sudo, AD, GPO 기반 정책 및 허용·차단 검증.
-3. 시스템 및 네트워크 보안: Linux, SSH, SELinux, firewalld, DNS 및 서비스 접근 제어.
+초기 공개는 대표 프로젝트 3개로 제한하고 나머지는 후속 업데이트한다(사용자 결정).
+핵심 장점 및 대표 프로젝트 후보(AI 제안, 최종 검토 대기):
+1. 문제 분석 — 보안 진단 및 시스템 하드닝.
+2. 보안 정책 설계 — FreeIPA 기반 IAM 접근 통제.
+3. 근거 기반 검증 — 웹 애플리케이션 데이터 보호.
+전체 경험 목록 및 후속 후보: [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md). 증적 확인 기준: [EVIDENCE_MATRIX.md](EVIDENCE_MATRIX.md). 초기 공개 후보가 검증되지 않으면 다른 검증된 경험으로 교체한다.
 
 각 경험은 STAR + E로 작성한다.
 - S (Situation): 환경 및 문제.
@@ -34,7 +36,7 @@
 - Git/GitHub 및 GitHub Pages: 변경 관리 및 HTTPS 정적 배포.
 - Chrome DevTools, Lighthouse(보조), Gitleaks 및 수동 검색: 품질·보안 검사.
 - 사용자 브라우저 → HTTPS → GitHub Pages → 정적 리소스.
-- 화면: 소개, 핵심 활동 3개, 근거 요약, 상세 근거 펼치기, GitHub 링크.
+- 화면: 소개, 핵심 장점 3개, 대표 프로젝트 3개와 연결된 근거 요약, 상세 근거 펼치기, GitHub 링크. 후속 프로젝트를 추가할 수 있는 구조를 고려하되 초기 배포에는 포함하지 않는다.
 - 두 기준 해상도에서 소개·활동·근거가 스크롤 전 보이도록 구성한다. 기본 HTML button 또는 details/summary를 사용하고 키보드 조작을 검증한다. 큰 움직임은 도입하지 않는 것을 기본으로 한다.
 - 예정 구조: index.html, assets/css/, assets/js/, assets/images/, docs/, README.md, .gitignore. 자동화 워크플로는 필요할 때만 도입한다.
 
@@ -53,7 +55,7 @@ AI는 승인 없이 목적·범위·외부 의존성·공개 콘텐츠를 변경
 ## 6. 형상 관리
 - 저장소: security-portfolio. 실제 초기 상태 Public, 기본 브랜치 main.
 - GitHub Flow: main 직접 변경 금지(운영 원칙), 작업 브랜치와 PR 사용.
-- 현재 작업: docs/project-plan. 후속 후보: feat/portfolio-ui, feat/interaction, test/quality-security, fix/* (실제 결함이 있는 경우만).
+- 계획 작업: docs/project-plan. 콘텐츠 작업: docs/content-inventory (계획 브랜치 기반). 후속 후보: feat/portfolio-ui, feat/interaction, test/quality-security, fix/* (실제 결함이 있는 경우만).
 - Conventional Commits: docs, feat, fix, style, test, chore, refactor.
 - PR에 목적, 변경 사항, 검증 결과 및 한계를 기록한다.
 - 최종 배포와 동일한 전체 커밋 SHA 및 HTTPS 소스 URL을 확보한다.
@@ -94,7 +96,7 @@ AI는 승인 없이 목적·범위·외부 의존성·공개 콘텐츠를 변경
 - AI 의존: 본인이 주요 코드와 판단 근거 설명.
 
 ## 10. 산출물
-현재: PROJECT_PLAN.md, REQUIREMENTS.md, DECISIONS.md, AI_COLLABORATION.md.
+현재: PROJECT_PLAN.md, REQUIREMENTS.md, DECISIONS.md, AI_COLLABORATION.md, CONTENT_INVENTORY.md, EVIDENCE_MATRIX.md.
 후속: 웹 소스, README, TEST_REPORT.md, SECURITY_REPORT.md, SUBMISSION.md, 공개 URL 및 전체 SHA 소스 URL. 문서 통합 가능.
 최종 제출문의 확인 방법은 접속 위치 / 3단계 이내 행동 / 통과 화면 / 실패 화면으로 구분하고, AI 판단 기록은 위임 / 직접 판단 / 미채택 제안과 이유로 구분한다. 실제 실행 후 확정한다.
 

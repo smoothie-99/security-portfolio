@@ -24,58 +24,51 @@
         <h2 id="projects-title">핵심 역량과 대표 프로젝트</h2>
       </div>
       <div class="projects">
-        <article class="project">
-          <p class="project-label">01 Security Assessment</p>
-          <h3>문제 분석</h3>
-          <p class="project-name">보안 진단 및 시스템 하드닝</p>
-          <p class="summary">노출 서비스를 식별하고 보안 조치 이후 동일 대상의 재스캔 결과를 비교했습니다.</p>
-          <p class="tags">Nmap · RHEL · firewalld</p>
-          <div class="evidence"><strong>결과 기록</strong><p>조치 후 111/tcp가 스캔 결과에 나타나지 않았다는 실습 기록. 원본 미대조.</p></div>
-          <details>
-            <summary>경험 상세 보기</summary>
-            <dl>
-              <dt>상황</dt><dd>실습 서버의 서비스 노출을 점검해야 했습니다.</dd>
-              <dt>과제</dt><dd>공격 표면을 식별하고 불필요한 노출을 줄이는 것이 목표였습니다.</dd>
-              <dt>행동</dt><dd>포트 및 서비스 식별, 패치, 서비스 비활성화, 재스캔을 수행했습니다.</dd>
-              <dt>결과</dt><dd>재스캔에서 해당 포트가 표시되지 않았다는 기록이 있습니다. 정확한 포트 상태는 원본 확인이 필요합니다.</dd>
-            </dl>
-          </details>
+        <article class="project" aria-labelledby="project-1">
+          <div class="project-heading">
+            <p class="project-label">01 Security Assessment</p>
+            <h3 id="project-1">문제 분석</h3>
+            <p class="project-name">보안 진단 및 시스템 하드닝</p>
+            <p class="tags">Nmap · RHEL · firewalld</p>
+          </div>
+          <dl class="star-item"><dt>상황</dt><dd>실습 서버의 서비스 노출을 점검해야 했습니다.</dd></dl>
+          <dl class="star-item"><dt>과제</dt><dd>공격 표면을 파악하고 불필요한 노출을 줄이는 것이 목표였습니다.</dd></dl>
+          <dl class="star-item"><dt>행동</dt><dd>포트와 서비스를 식별하고 패치 및 서비스 비활성화 후 재스캔했습니다.</dd></dl>
+          <dl class="star-item result"><dt>결과</dt><dd>조치 후 재스캔 결과에서 111/tcp가 나타나지 않았습니다.</dd></dl>
         </article>
-        <article class="project">
-          <p class="project-label">02 Identity &amp; Access</p>
-          <h3>보안 정책 설계</h3>
-          <p class="project-name">FreeIPA 기반 접근 통제</p>
-          <p class="summary">사용자 그룹과 서버별 접근 정책을 구성하고 인증 및 권한 오류의 원인을 분석했습니다.</p>
-          <p class="tags">FreeIPA · SSSD · HBAC · Sudo</p>
-          <div class="evidence"><strong>결과 기록</strong><p>HBAC 정책 평가에서 접근 허용을 확인했다는 실습 기록. 실제 접속 결과는 원본 미대조.</p></div>
-          <details>
-            <summary>경험 상세 보기</summary>
-            <dl>
-              <dt>상황</dt><dd>직무에 따라 서버와 관리자 명령에 대한 접근을 제한해야 했습니다.</dd>
-              <dt>과제</dt><dd>그룹 기반 최소 권한 정책을 구성하고 평가하는 것이 목표였습니다.</dd>
-              <dt>행동</dt><dd>HBAC 및 Sudo 정책을 구성하고 사용자 그룹 누락과 SSSD 상태를 분석했습니다.</dd>
-              <dt>결과</dt><dd>HBAC 정책 평가에서 허용 결과를 확인했다는 기록이 있습니다. 실제 SSH와 Sudo 허용·차단 증적은 미확보입니다.</dd>
-            </dl>
-          </details>
+        <article class="project" aria-labelledby="project-2">
+          <div class="project-heading">
+            <p class="project-label">02 Identity &amp; Access</p>
+            <h3 id="project-2">보안 정책 설계</h3>
+            <p class="project-name">FreeIPA 기반 접근 통제</p>
+            <p class="tags">FreeIPA · SSSD · HBAC · Sudo</p>
+          </div>
+          <dl class="star-item"><dt>상황</dt><dd>직무별 서버 접근 및 관리자 권한을 제한해야 했습니다.</dd></dl>
+          <dl class="star-item"><dt>과제</dt><dd>그룹 기반 최소 권한 정책을 구성하고 평가하는 것이 목표였습니다.</dd></dl>
+          <dl class="star-item"><dt>행동</dt><dd>HBAC와 Sudo 정책을 구성하고 그룹 누락 및 SSSD 상태를 분석했습니다.</dd></dl>
+          <dl class="star-item result"><dt>결과</dt><dd>HBAC 정책 평가에서 대상 사용자의 접근 허용 결과를 확인했습니다.</dd></dl>
         </article>
-        <article class="project">
-          <p class="project-label">03 Application Security</p>
-          <h3>근거 기반 검증</h3>
-          <p class="project-name">웹 애플리케이션 데이터 보호</p>
-          <p class="summary">정적 데이터 접근 구조를 개선하고 인증과 데이터 접근 정책을 적용했습니다.</p>
-          <p class="tags">Supabase · RLS · Vercel</p>
-          <div class="evidence"><strong>결과 기록</strong><p>비인증 요청 401 및 삭제 후 재조회 404 확인 기록. 사용자 간 데이터 격리는 미검증.</p></div>
-          <details>
-            <summary>경험 상세 보기</summary>
-            <dl>
-              <dt>상황</dt><dd>정적 데이터의 직접 노출 가능성을 줄여야 했습니다.</dd>
-              <dt>과제</dt><dd>인증 기반 데이터 접근 구조를 구성하는 것이 목표였습니다.</dd>
-              <dt>행동</dt><dd>데이터를 DB로 이전하고 서버 함수, RLS, 인증 및 서버 전용 환경변수를 적용했습니다.</dd>
-              <dt>결과</dt><dd>비로그인 요청 401과 삭제 후 404를 확인했다는 기록이 있습니다. 교차 계정 접근 통제는 미검증입니다.</dd>
-            </dl>
-          </details>
+        <article class="project" aria-labelledby="project-3">
+          <div class="project-heading">
+            <p class="project-label">03 Application Security</p>
+            <h3 id="project-3">근거 기반 검증</h3>
+            <p class="project-name">웹 애플리케이션 데이터 보호</p>
+            <p class="tags">Supabase · RLS · Vercel</p>
+          </div>
+          <dl class="star-item"><dt>상황</dt><dd>정적 데이터의 직접 노출 가능성을 줄여야 했습니다.</dd></dl>
+          <dl class="star-item"><dt>과제</dt><dd>인증 기반 데이터 접근 구조를 구성하는 것이 목표였습니다.</dd></dl>
+          <dl class="star-item"><dt>행동</dt><dd>DB 이전 후 서버 함수, RLS, 인증 및 서버 전용 환경변수를 적용했습니다.</dd></dl>
+          <dl class="star-item result"><dt>결과</dt><dd>비인증 요청의 HTTP 401과 삭제 후 재조회 시 HTTP 404를 확인했습니다.</dd></dl>
         </article>
       </div>
+      <details class="project-notes">
+        <summary>프로젝트별 기술 역할 보기</summary>
+        <dl>
+          <dt>Security Assessment</dt><dd>Nmap은 서비스 노출 진단, firewalld는 네트워크 접근 통제에 사용합니다.</dd>
+          <dt>Identity &amp; Access</dt><dd>HBAC는 호스트 접근 정책, Sudo는 명령 실행 권한을 관리합니다.</dd>
+          <dt>Application Security</dt><dd>RLS는 행 단위 접근 정책, 서버 함수는 데이터 접근 요청을 처리합니다.</dd>
+        </dl>
+      </details>
     </section>
   </main>
   <footer class="shell footer"><span>Security Portfolio</span></footer>

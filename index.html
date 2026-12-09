@@ -6,69 +6,109 @@
   <meta name="description" content="보안 진단, 접근 통제, 데이터 보호 실습을 소개하는 개인 보안 포트폴리오">
   <title>Security Portfolio | 보안 엔지니어 포트폴리오</title>
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="shell header">
-    <span class="brand">SECURITY / PORTFOLIO</span>
-    <a href="https://github.com/smoothie-99/security-portfolio">GitHub 소스</a>
+    <a class="brand" href="#home"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 21 7v5c0 5-5 8-9 10-4-2-9-5-9-10V7z"/><path d="m8 12 3 3 5-6"/></svg><span>Security Portfolio</span></a>
+    <nav aria-label="주 메뉴"><a href="#home">Home</a><a href="https://github.com/smoothie-99/security-portfolio">GitHub <span aria-hidden="true">↗</span></a></nav>
   </header>
-  <main id="main" class="shell">
-    <section class="intro" aria-labelledby="intro-title">
-      <p class="eyebrow">ABOUT ME · SECURITY ENGINEERING</p>
-      <h1 id="intro-title">보안 문제를 분석하고,<br>정책으로 해결하고, 결과를 검증합니다.</h1>
-      <p class="lead">시스템과 네트워크의 구조를 이해하는 보안 엔지니어를 목표로 합니다. 교육 실습을 통해 공격 표면 분석, 접근 통제, 데이터 보호를 경험하고 있습니다.</p>
-    </section>
-    <section aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">핵심 역량과 대표 프로젝트</h2>
-      </div>
-      <div class="projects">
-        <article class="project" aria-labelledby="project-1">
-          <div class="project-heading">
+  <main id="main" class="shell" tabindex="-1">
+    <div id="home" class="view">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">INFRASTRUCTURE · IAM · SECURITY</p>
+        <h1 id="intro-title" tabindex="-1">Security Engineer.</h1>
+        <p class="headline">시스템을 이해하고, 위험을 분석하며,<br>안전한 환경을 설계합니다.</p>
+        <p class="lead">시스템 및 네트워크 보안, 중앙 집중형 접근 통제, 웹 애플리케이션 보안을 중심으로 문제 해결 경험을 쌓고 있습니다.</p>
+        <ul class="tags" aria-label="사용 기술"><li>Linux</li><li>Network Security</li><li>IAM</li><li>Security Assessment</li></ul>
+      </section>
+      <section class="work" aria-labelledby="projects-title">
+        <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2 id="projects-title">Security Projects</h2></div>
+        <div class="projects">
+          <article class="project">
+            <div class="card-top"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg><span aria-hidden="true">↗</span></div>
             <p class="project-label">01 Security Assessment</p>
-            <h3 id="project-1">문제 분석</h3>
-            <p class="project-name">보안 진단 및 시스템 하드닝</p>
-            <p class="tags">Nmap · RHEL · firewalld</p>
-          </div>
-          <dl class="star-item"><dt>상황</dt><dd>실습 서버의 서비스 노출을 점검해야 했습니다.</dd></dl>
-          <dl class="star-item"><dt>과제</dt><dd>공격 표면을 파악하고 불필요한 노출을 줄이는 것이 목표였습니다.</dd></dl>
-          <dl class="star-item"><dt>행동</dt><dd>포트와 서비스를 식별하고 패치 및 서비스 비활성화 후 재스캔했습니다.</dd></dl>
-          <dl class="star-item result"><dt>결과</dt><dd>조치 후 재스캔 결과에서 111/tcp가 나타나지 않았습니다.</dd></dl>
-        </article>
-        <article class="project" aria-labelledby="project-2">
-          <div class="project-heading">
+            <h3><a class="project-link" href="#assessment">공격 표면 분석 및 하드닝<span class="sr-only"> 상세 보기</span></a></h3>
+            <p class="description">노출 서비스를 식별하고 보안 조치 전후의 시스템 상태를 비교했습니다.</p>
+            <div class="implementation"><span class="eyebrow">IMPLEMENTATION</span><p>포트 스캔 · 패치 · 서비스 비활성화 · 재진단</p></div>
+            <div class="result"><strong>111/tcp 미표시</strong><span>보안 조치 이후 재스캔 결과</span></div>
+            <ul class="tags" aria-label="사용 기술"><li>Nmap</li><li>RHEL</li><li>firewalld</li></ul>
+            <div class="card-bottom" aria-hidden="true"><span>View Project</span><span>→</span></div>
+          </article>
+          <article class="project">
+            <div class="card-top"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="18" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></svg><span aria-hidden="true">↗</span></div>
             <p class="project-label">02 Identity &amp; Access</p>
-            <h3 id="project-2">보안 정책 설계</h3>
-            <p class="project-name">FreeIPA 기반 접근 통제</p>
-            <p class="tags">FreeIPA · SSSD · HBAC · Sudo</p>
-          </div>
-          <dl class="star-item"><dt>상황</dt><dd>직무별 서버 접근 및 관리자 권한을 제한해야 했습니다.</dd></dl>
-          <dl class="star-item"><dt>과제</dt><dd>그룹 기반 최소 권한 정책을 구성하고 평가하는 것이 목표였습니다.</dd></dl>
-          <dl class="star-item"><dt>행동</dt><dd>HBAC와 Sudo 정책을 구성하고 그룹 누락 및 SSSD 상태를 분석했습니다.</dd></dl>
-          <dl class="star-item result"><dt>결과</dt><dd>HBAC 정책 평가에서 대상 사용자의 접근 허용 결과를 확인했습니다.</dd></dl>
-        </article>
-        <article class="project" aria-labelledby="project-3">
-          <div class="project-heading">
+            <h3><a class="project-link" href="#iam">중앙 집중형 접근 통제<span class="sr-only"> 상세 보기</span></a></h3>
+            <p class="description">직무별 서버 접근 및 관리자 권한을 제한하는 정책을 구성했습니다.</p>
+            <div class="implementation"><span class="eyebrow">IMPLEMENTATION</span><p>HBAC · Sudo · 인증 오류 분석</p></div>
+            <div class="result"><strong>Access Granted</strong><span>HBAC 정책 평가 결과</span></div>
+            <ul class="tags" aria-label="사용 기술"><li>FreeIPA</li><li>SSSD</li><li>HBAC</li><li>Sudo</li></ul>
+            <div class="card-bottom" aria-hidden="true"><span>View Project</span><span>→</span></div>
+          </article>
+          <article class="project">
+            <div class="card-top"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 21 7v5c0 5-5 8-9 10-4-2-9-5-9-10V7z"/><path d="m8 12 3 3 5-6"/></svg><span aria-hidden="true">↗</span></div>
             <p class="project-label">03 Application Security</p>
-            <h3 id="project-3">근거 기반 검증</h3>
-            <p class="project-name">웹 애플리케이션 데이터 보호</p>
-            <p class="tags">Supabase · RLS · Vercel</p>
-          </div>
-          <dl class="star-item"><dt>상황</dt><dd>정적 데이터의 직접 노출 가능성을 줄여야 했습니다.</dd></dl>
-          <dl class="star-item"><dt>과제</dt><dd>인증 기반 데이터 접근 구조를 구성하는 것이 목표였습니다.</dd></dl>
-          <dl class="star-item"><dt>행동</dt><dd>DB 이전 후 서버 함수, RLS, 인증 및 서버 전용 환경변수를 적용했습니다.</dd></dl>
-          <dl class="star-item result"><dt>결과</dt><dd>비인증 요청의 HTTP 401과 삭제 후 재조회 시 HTTP 404를 확인했습니다.</dd></dl>
-        </article>
+            <h3><a class="project-link" href="#application">웹 서비스 데이터 보호<span class="sr-only"> 상세 보기</span></a></h3>
+            <p class="description">인증 기반 데이터 접근 구조를 구성하고 비인증 요청을 제한했습니다.</p>
+            <div class="implementation"><span class="eyebrow">IMPLEMENTATION</span><p>인증 · RLS · 서버 측 데이터 접근</p></div>
+            <div class="result"><strong>HTTP 401 / 404</strong><span>비인증 요청 및 삭제 후 조회 검증</span></div>
+            <ul class="tags" aria-label="사용 기술"><li>Supabase</li><li>RLS</li><li>Vercel</li></ul>
+            <div class="card-bottom" aria-hidden="true"><span>View Project</span><span>→</span></div>
+          </article>
+        </div>
+      </section>
+    </div>
+    <section id="assessment" class="view detail" aria-labelledby="assessment-title" hidden>
+      <a class="back" href="#home">← All Projects</a>
+      <div class="detail-heading">
+        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg>
+        <p class="eyebrow">01 Security Assessment</p>
+        <h1 id="assessment-title" tabindex="-1">공격 표면 분석 및 하드닝</h1>
+        <p class="lead">노출 서비스를 식별하고 보안 조치 전후의 시스템 상태를 비교했습니다.</p>
+        <ul class="tags" aria-label="사용 기술"><li>Nmap</li><li>RHEL</li><li>firewalld</li></ul>
       </div>
-      <details class="project-notes">
-        <summary>프로젝트별 기술 역할 보기</summary>
-        <dl>
-          <dt>Security Assessment</dt><dd>Nmap은 서비스 노출 진단, firewalld는 네트워크 접근 통제에 사용합니다.</dd>
-          <dt>Identity &amp; Access</dt><dd>HBAC는 호스트 접근 정책, Sudo는 명령 실행 권한을 관리합니다.</dd>
-          <dt>Application Security</dt><dd>RLS는 행 단위 접근 정책, 서버 함수는 데이터 접근 요청을 처리합니다.</dd>
-        </dl>
-      </details>
+      <div class="detail-grid">
+        <section class="detail-panel"><p class="eyebrow">01 / SITUATION</p><h2>문제 및 배경</h2><p>실습 서버의 서비스 노출을 점검해야 했습니다.</p></section>
+        <section class="detail-panel"><p class="eyebrow">02 / TASK</p><h2>해결 목표</h2><p>공격 표면을 파악하고 불필요한 노출을 줄이는 것이 목표였습니다.</p></section>
+        <section class="detail-panel wide"><p class="eyebrow">03 / ACTION</p><h2>분석 및 보안 조치</h2><p>포트와 서비스를 식별하고 패치 및 서비스 비활성화 후 재스캔했습니다.</p></section>
+        <section class="detail-panel wide detail-result"><p class="eyebrow">04 / RESULT</p><h2>111/tcp 미표시</h2><p>조치 후 재스캔 결과에서 111/tcp가 나타나지 않았습니다.</p></section>
+      </div>
+      <nav class="detail-nav" aria-label="프로젝트 탐색"><span></span><a href="#iam">다음 프로젝트 →</a></nav>
+    </section>
+    <section id="iam" class="view detail" aria-labelledby="iam-title" hidden>
+      <a class="back" href="#home">← All Projects</a>
+      <div class="detail-heading">
+        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="18" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></svg>
+        <p class="eyebrow">02 Identity &amp; Access</p>
+        <h1 id="iam-title" tabindex="-1">중앙 집중형 접근 통제</h1>
+        <p class="lead">직무별 서버 접근 및 관리자 권한을 제한하는 정책을 구성했습니다.</p>
+        <ul class="tags" aria-label="사용 기술"><li>FreeIPA</li><li>SSSD</li><li>HBAC</li><li>Sudo</li></ul>
+      </div>
+      <div class="detail-grid">
+        <section class="detail-panel"><p class="eyebrow">01 / SITUATION</p><h2>문제 및 배경</h2><p>직무별 서버 접근 및 관리자 권한을 제한해야 했습니다.</p></section>
+        <section class="detail-panel"><p class="eyebrow">02 / TASK</p><h2>해결 목표</h2><p>그룹 기반 최소 권한 정책을 구성하고 평가하는 것이 목표였습니다.</p></section>
+        <section class="detail-panel wide"><p class="eyebrow">03 / ACTION</p><h2>분석 및 보안 조치</h2><p>HBAC와 Sudo 정책을 구성하고 그룹 누락 및 SSSD 상태를 분석했습니다.</p></section>
+        <section class="detail-panel wide detail-result"><p class="eyebrow">04 / RESULT</p><h2>Access Granted</h2><p>HBAC 정책 평가에서 대상 사용자의 접근 허용 결과를 확인했습니다.</p></section>
+      </div>
+      <nav class="detail-nav" aria-label="프로젝트 탐색"><a href="#assessment">← 이전 프로젝트</a><a href="#application">다음 프로젝트 →</a></nav>
+    </section>
+    <section id="application" class="view detail" aria-labelledby="application-title" hidden>
+      <a class="back" href="#home">← All Projects</a>
+      <div class="detail-heading">
+        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 21 7v5c0 5-5 8-9 10-4-2-9-5-9-10V7z"/><path d="m8 12 3 3 5-6"/></svg>
+        <p class="eyebrow">03 Application Security</p>
+        <h1 id="application-title" tabindex="-1">웹 서비스 데이터 보호</h1>
+        <p class="lead">인증 기반 데이터 접근 구조를 구성하고 비인증 요청을 제한했습니다.</p>
+        <ul class="tags" aria-label="사용 기술"><li>Supabase</li><li>RLS</li><li>Vercel</li></ul>
+      </div>
+      <div class="detail-grid">
+        <section class="detail-panel"><p class="eyebrow">01 / SITUATION</p><h2>문제 및 배경</h2><p>정적 데이터의 직접 노출 가능성을 줄여야 했습니다.</p></section>
+        <section class="detail-panel"><p class="eyebrow">02 / TASK</p><h2>해결 목표</h2><p>인증 기반 데이터 접근 구조를 구성하는 것이 목표였습니다.</p></section>
+        <section class="detail-panel wide"><p class="eyebrow">03 / ACTION</p><h2>분석 및 보안 조치</h2><p>DB 이전 후 서버 함수, RLS, 인증 및 서버 전용 환경변수를 적용했습니다.</p></section>
+        <section class="detail-panel wide detail-result"><p class="eyebrow">04 / RESULT</p><h2>HTTP 401 / 404</h2><p>비인증 요청의 HTTP 401과 삭제 후 재조회 시 HTTP 404를 확인했습니다.</p></section>
+      </div>
+      <nav class="detail-nav" aria-label="프로젝트 탐색"><a href="#iam">← 이전 프로젝트</a><span></span></nav>
     </section>
   </main>
   <footer class="shell footer"><span>Security Portfolio</span></footer>

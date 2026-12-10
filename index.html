@@ -23,6 +23,10 @@
         <p class="lead">시스템 및 네트워크 보안, 중앙 집중형 접근 통제, 웹 애플리케이션 보안을 중심으로 문제 해결 경험을 쌓고 있습니다.</p>
         <ul class="tags" aria-label="사용 기술"><li>Linux</li><li>Network Security</li><li>IAM</li><li>Security Assessment</li></ul>
       </section>
+      <section class="certifications" aria-labelledby="certifications-title">
+        <h2 id="certifications-title">Certifications</h2>
+        <ul class="certification-list"><li>정보처리기사</li><li>컴퓨터활용능력 1급</li></ul>
+      </section>
       <section class="work" aria-labelledby="projects-title">
         <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2 id="projects-title">Security Projects</h2></div>
         <div class="projects">
@@ -69,10 +73,9 @@
         <ul class="tags" aria-label="사용 기술"><li>Nmap</li><li>RHEL</li><li>firewalld</li></ul>
       </div>
       <div class="detail-grid">
-        <section class="detail-panel"><p class="eyebrow">01 / SITUATION</p><h2>문제 및 배경</h2><p>실습 서버의 서비스 노출을 점검해야 했습니다.</p></section>
-        <section class="detail-panel"><p class="eyebrow">02 / TASK</p><h2>해결 목표</h2><p>공격 표면을 파악하고 불필요한 노출을 줄이는 것이 목표였습니다.</p></section>
-        <section class="detail-panel wide"><p class="eyebrow">03 / ACTION</p><h2>분석 및 보안 조치</h2><p>포트와 서비스를 식별하고 패치 및 서비스 비활성화 후 재스캔했습니다.</p></section>
-        <section class="detail-panel wide detail-result"><p class="eyebrow">04 / RESULT</p><h2>111/tcp 미표시</h2><p>조치 후 재스캔 결과에서 111/tcp가 나타나지 않았습니다.</p></section>
+        <section class="detail-panel wide"><h2>프로젝트 개요</h2><p>실습 서버의 서비스 노출을 점검해야 했습니다. 공격 표면을 파악하고 불필요한 노출을 줄이는 것이 목표였습니다.</p></section>
+        <section class="detail-panel wide"><h2>주요 보안 조치</h2><p>포트와 서비스를 식별하고 패치 및 서비스 비활성화 후 재스캔했습니다.</p></section>
+        <section class="detail-panel wide detail-result"><h2>검증 결과</h2><strong class="detail-metric">111/tcp 미표시</strong><p>조치 후 재스캔 결과에서 111/tcp가 나타나지 않았습니다.</p></section>
       </div>
       <nav class="detail-nav" aria-label="프로젝트 탐색"><span></span><a href="#iam">다음 프로젝트 →</a></nav>
     </section>
@@ -86,10 +89,9 @@
         <ul class="tags" aria-label="사용 기술"><li>FreeIPA</li><li>SSSD</li><li>HBAC</li><li>Sudo</li></ul>
       </div>
       <div class="detail-grid">
-        <section class="detail-panel"><p class="eyebrow">01 / SITUATION</p><h2>문제 및 배경</h2><p>직무별 서버 접근 및 관리자 권한을 제한해야 했습니다.</p></section>
-        <section class="detail-panel"><p class="eyebrow">02 / TASK</p><h2>해결 목표</h2><p>그룹 기반 최소 권한 정책을 구성하고 평가하는 것이 목표였습니다.</p></section>
-        <section class="detail-panel wide"><p class="eyebrow">03 / ACTION</p><h2>분석 및 보안 조치</h2><p>HBAC와 Sudo 정책을 구성하고 그룹 누락 및 SSSD 상태를 분석했습니다.</p></section>
-        <section class="detail-panel wide detail-result"><p class="eyebrow">04 / RESULT</p><h2>Access Granted</h2><p>HBAC 정책 평가에서 대상 사용자의 접근 허용 결과를 확인했습니다.</p></section>
+        <section class="detail-panel wide"><h2>프로젝트 개요</h2><p>직무별 서버 접근 및 관리자 권한을 제한해야 했습니다. 그룹 기반 최소 권한 정책을 구성하고 평가하는 것이 목표였습니다.</p></section>
+        <section class="detail-panel wide"><h2>주요 보안 조치</h2><p>HBAC와 Sudo 정책을 구성하고 그룹 누락 및 SSSD 상태를 분석했습니다.</p></section>
+        <section class="detail-panel wide detail-result"><h2>검증 결과</h2><strong class="detail-metric">Access Granted</strong><p>HBAC 정책 평가에서 대상 사용자의 접근 허용 결과를 확인했습니다.</p></section>
       </div>
       <nav class="detail-nav" aria-label="프로젝트 탐색"><a href="#assessment">← 이전 프로젝트</a><a href="#application">다음 프로젝트 →</a></nav>
     </section>
@@ -103,10 +105,9 @@
         <ul class="tags" aria-label="사용 기술"><li>Supabase</li><li>RLS</li><li>Vercel</li></ul>
       </div>
       <div class="detail-grid">
-        <section class="detail-panel"><p class="eyebrow">01 / SITUATION</p><h2>문제 및 배경</h2><p>정적 데이터의 직접 노출 가능성을 줄여야 했습니다.</p></section>
-        <section class="detail-panel"><p class="eyebrow">02 / TASK</p><h2>해결 목표</h2><p>인증 기반 데이터 접근 구조를 구성하는 것이 목표였습니다.</p></section>
-        <section class="detail-panel wide"><p class="eyebrow">03 / ACTION</p><h2>분석 및 보안 조치</h2><p>DB 이전 후 서버 함수, RLS, 인증 및 서버 전용 환경변수를 적용했습니다.</p></section>
-        <section class="detail-panel wide detail-result"><p class="eyebrow">04 / RESULT</p><h2>HTTP 401 / 404</h2><p>비인증 요청의 HTTP 401과 삭제 후 재조회 시 HTTP 404를 확인했습니다.</p></section>
+        <section class="detail-panel wide"><h2>프로젝트 개요</h2><p>정적 데이터의 직접 노출 가능성을 줄여야 했습니다. 인증 기반 데이터 접근 구조를 구성하는 것이 목표였습니다.</p></section>
+        <section class="detail-panel wide"><h2>주요 보안 조치</h2><p>DB 이전 후 서버 함수, RLS, 인증 및 서버 전용 환경변수를 적용했습니다.</p></section>
+        <section class="detail-panel wide detail-result"><h2>검증 결과</h2><strong class="detail-metric">HTTP 401 / 404</strong><p>비인증 요청의 HTTP 401과 삭제 후 재조회 시 HTTP 404를 확인했습니다.</p></section>
       </div>
       <nav class="detail-nav" aria-label="프로젝트 탐색"><a href="#iam">← 이전 프로젝트</a><span></span></nav>
     </section>

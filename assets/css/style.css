@@ -77,3 +77,10 @@ h3 { font-size: 19px; line-height: 1.35; letter-spacing: -.035em; margin: 0; }
   .headline br { display: none; }
   .detail-grid { grid-template-columns: 1fr; }
 }
+
+.certifications { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 0 0 14px; }
+.certifications h2 { font-size: 15px; margin: 0; }
+.certification-list { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+.certification-list li { background: var(--paper); border: 1px solid var(--line); border-radius: 5px; padding: 4px 10px; font-size: 13px; font-weight: 650; color: var(--ink); }
+.detail-metric { display: block; font-size: 22px; color: var(--ink); margin: 4px 0 8px; }
+.detail-panel h2 { margin-top: 0; }
